@@ -43,7 +43,9 @@ import ErpSettings from '@/pages/erp/Settings'
 /** Scroll to top on every route change. */
 function ScrollToTop() {
   const { pathname } = useLocation()
-  useEffect(() => window.scrollTo(0, 0), [pathname])
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [pathname])
   return null
 }
 
